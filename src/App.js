@@ -109,7 +109,7 @@
 //           {/* <Route path='edit' element={<Quot />} /><MultiImage /> */}
 //           <Route path="images" element={ <MultiImage />} />
 //           <Route path="/bill-preview" element={<BillPreviewScreen />} />
-//           <Route path="manageblob-ckeck-kumudu" element={<BlobManager />} />
+//           <Route path="manage-blob-check" element={<BlobManager />} />
 //         </Route>
 //         {/* <Route path="/quot" element={<QuotationBillingSystem />}>
 //   <Route index element={<QuotationModule />} />
@@ -370,7 +370,7 @@ function AppRoutes() {
           {/* <Route path='edit' element={<Quot />} /> */}
           <Route path="images" element={<MultiImage />} />
           <Route path="bill-preview" element={<BillPreviewScreen />} />
-          <Route path="manageblob-ckeck-kumudu" element={<BlobManager />} />
+          <Route path="manage-blob-check" element={<BlobManager />} />
         </Route>
         {/* <Route path="/quot" element={<Outlet />}>
   <Route index element={<Quot />} />

@@ -376,7 +376,7 @@ try {
   storeData = null;
 }
 
-const jewellerName = storeData?.Name || "KUMUDU IMAGE APP";
+const jewellerName = storeData?.Name || "Jewellery ERP";
 
 
 

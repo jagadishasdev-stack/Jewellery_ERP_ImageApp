@@ -610,7 +610,7 @@ try {
   storeData = null;
 }
 
-const jewellerName = storeData?.Name || "KUMUDU IMAGE APP";
+const jewellerName = storeData?.Name || "Jewellery ERP";
 
     const reader = new FileReader();
     reader.onloadend = async () => {

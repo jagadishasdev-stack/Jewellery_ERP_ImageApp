@@ -560,7 +560,7 @@
 //             lineHeight: 1.6,
 //           }}
 //         >
-//           Powered by Kumudu Software Solution
+//           Powered by Jewellery ERP
 //         </Typography>
 //         <Typography
 //           variant="caption"
@@ -1174,7 +1174,7 @@ const Sidebar = ({ mobileOpen, handleDrawerToggle }) => {
             lineHeight: 1.6,
           }}
         >
-          Powered by Kumudu Software Solution
+          Powered by Jewellery ERP
         </Typography>
         <Typography
           variant="caption"

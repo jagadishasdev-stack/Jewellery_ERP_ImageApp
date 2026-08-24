@@ -74,7 +74,7 @@ const ProtectedRoute = ({ children }) => {
 
         <Typography variant="body2" sx={{ mb: 5, fontWeight: 500, color: "gray", textAlign: "center" }}>
           from <br />
-          <b>Kumudu Software Solution</b>
+          <b>Jewellery ERP</b>
         </Typography>
       </Box>
     );
