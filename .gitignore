@@ -1,0 +1,52 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
+/build
+
+
+
+ios/
+android/
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.jks
+*.keystore
+*.p12
+*.pem
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey.json
+
+# Stray large archives — not source code, exceed GitHub's 100MB file limit
+*.rar
+*.zip
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+# .gitignore
+src/pages/ImageCropperComponent.jsx
+src/pages/soldreportbackup.jsx
+src/AI/AIImageGenerator.jsx
+src/AI/backup.jsx
+src/AI/ImageWithScale.jsx
+src/AI/ScaleImage.jsx
+src/AI/ImageGenerator.jsx
+# src/components/QuotationBillingSystem
+src/context/AppContext1.jsx
+
+
