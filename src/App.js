@@ -261,6 +261,7 @@ import { useEffect, useState } from "react";
 import { App as CapacitorApp } from "@capacitor/app";
 import { AppProvider } from "./context/AppContext";
 import { TenantProvider } from "./context/TenantContext";
+import { StaffProvider } from "./context/StaffContext";
 import ProtectedRoute from "./routes/ProtectedRoute";
 import LicenseActivation from "./pages/LicenseActivation";
 import SoldReport from "./pages/SoldReport";
@@ -525,15 +526,17 @@ function App() {
   return (
     <BrowserRouter>
       <TenantProvider>
-        <AppSettingsProvider>
-          <AppProvider>
-            <SearchProvider>
-              <ImageStatusProvider>
-                <AppRoutes />
-              </ImageStatusProvider>
-            </SearchProvider>
-          </AppProvider>
-        </AppSettingsProvider>
+        <StaffProvider>
+          <AppSettingsProvider>
+            <AppProvider>
+              <SearchProvider>
+                <ImageStatusProvider>
+                  <AppRoutes />
+                </ImageStatusProvider>
+              </SearchProvider>
+            </AppProvider>
+          </AppSettingsProvider>
+        </StaffProvider>
       </TenantProvider>
     </BrowserRouter>
   );

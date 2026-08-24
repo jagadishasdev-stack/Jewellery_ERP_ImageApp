@@ -640,6 +640,7 @@ import {
   Avatar,
   Typography,
   Chip,
+  Link as MuiLink,
 } from "@mui/material";
 import CloseIcon from "@mui/icons-material/Close";
 import IconButton from "@mui/material/IconButton";
@@ -655,6 +656,7 @@ import AddShoppingCartIcon from "@mui/icons-material/AddShoppingCart";
 import ImageIcon from "@mui/icons-material/Image"; // ← RESTORED (was missing)
 import { useNavigate, useLocation } from "react-router-dom";
 import { useAppContext } from "../context/AppContext";
+import { useStaff } from "../context/StaffContext";
 import { useEffect, useState } from "react";
 import { useSafeAreaTop } from "../utils/safeArea";
 import { getStorePath } from "../utils/store";
@@ -684,6 +686,7 @@ const Sidebar = ({ mobileOpen, handleDrawerToggle }) => {
   const safeAreaTop = useSafeAreaTop();
   const navigate = useNavigate();
   const location = useLocation();
+  const { activeStaff, switchUser } = useStaff();
   const {
     logout,
     customer,
@@ -1164,6 +1167,17 @@ const Sidebar = ({ mobileOpen, handleDrawerToggle }) => {
           pb: `calc(env(safe-area-inset-bottom) + 16px)`,
         }}
       >
+        {activeStaff && (
+          <Typography
+            variant="caption"
+            sx={{ color: "#64748b", display: "block", mb: 0.75, fontSize: 12, lineHeight: 1.6 }}
+          >
+            Signed in as <b>{activeStaff.fullName}</b> ·{" "}
+            <MuiLink component="button" type="button" onClick={switchUser} sx={{ fontSize: 12 }}>
+              Switch User
+            </MuiLink>
+          </Typography>
+        )}
         <Typography
           variant="caption"
           sx={{

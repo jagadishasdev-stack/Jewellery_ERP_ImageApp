@@ -2,12 +2,15 @@ import React from "react";
 import { Navigate } from "react-router-dom";
 import { Box, Typography } from "@mui/material";
 import { useTenant } from "../context/TenantContext";
+import { useStaff } from "../context/StaffContext";
+import StaffPinScreen from "../pages/StaffPinScreen";
 
 const ProtectedRoute = ({ children }) => {
   const { isConfigured, isLoading } = useTenant();
+  const { activeStaff, isLoading: staffLoading, skippedThisSession } = useStaff();
 
   // While restoring/refreshing the cached license on app start
-  if (isLoading) {
+  if (isLoading || staffLoading) {
     return (
       <Box
         sx={{
@@ -82,6 +85,13 @@ const ProtectedRoute = ({ children }) => {
 
   if (!isConfigured) {
     return <Navigate to="/login" replace />;
+  }
+
+  // Device is licensed, but no one's identified themselves yet on it this
+  // session — show the picker. "Skip for now" (or no staff having a PIN set
+  // at all) lets the app be used exactly as before, attributed to the device.
+  if (!activeStaff && !skippedThisSession) {
+    return <StaffPinScreen />;
   }
 
   return children;
